@@ -3,7 +3,7 @@ Contributors: savvasha
 Tags: sportspress, events, summary, resume
 Requires at least: 5.3
 Requires PHP: 7.4
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 2.1
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl.html
